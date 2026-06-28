@@ -98,6 +98,22 @@
                     "inference_profile_geos": ["us", "eu", "global"]
                 },
                 {
+                    "label": "anthropic.claude-fable-5-v1",
+                    "name": "anthropic.claude-fable-5-v1",
+                    "description": "Claude Fable 5 - Anthropic's most capable frontier model",
+                    "input_cost": 0.000015,
+                    "output_cost": 0.000075,
+                    "inference_profile_geos": ["us", "eu", "global"]
+                },
+                {
+                    "label": "anthropic.claude-opus-4-8",
+                    "name": "anthropic.claude-opus-4-8",
+                    "description": "Claude 4.8 Opus - Latest Opus model",
+                    "input_cost": 0.000005,
+                    "output_cost": 0.000025,
+                    "inference_profile_geos": ["us", "eu", "global"]
+                },
+                {
                     "label": "anthropic.claude-opus-4-7",
                     "name": "anthropic.claude-opus-4-7",
                     "description": "Claude 4.7 Opus - Latest and most powerful Claude, multimodal",
@@ -951,6 +967,20 @@
             "name": "chatAnthropic",
             "models": [
                 {
+                    "label": "claude-fable-5",
+                    "name": "claude-fable-5",
+                    "description": "Claude Fable 5 - Anthropic's most capable frontier model",
+                    "input_cost": 0.000015,
+                    "output_cost": 0.000075
+                },
+                {
+                    "label": "claude-opus-4-8",
+                    "name": "claude-opus-4-8",
+                    "description": "Claude 4.8 Opus",
+                    "input_cost": 0.000005,
+                    "output_cost": 0.000025
+                },
+                {
                     "label": "claude-opus-4-7",
                     "name": "claude-opus-4-7",
                     "description": "Claude 4.7 Opus",
@@ -1304,6 +1334,20 @@
                     "name": "gemini-1.0-pro-vision",
                     "input_cost": 0.000000125,
                     "output_cost": 0.000000375
+                },
+                {
+                    "label": "claude-fable-5",
+                    "name": "claude-fable-5",
+                    "description": "Claude Fable 5 - Anthropic's most capable frontier model",
+                    "input_cost": 0.000015,
+                    "output_cost": 0.000075
+                },
+                {
+                    "label": "claude-opus-4-8",
+                    "name": "claude-opus-4-8",
+                    "description": "Claude 4.8 Opus",
+                    "input_cost": 0.000005,
+                    "output_cost": 0.000025
                 },
                 {
                     "label": "claude-opus-4-7",
